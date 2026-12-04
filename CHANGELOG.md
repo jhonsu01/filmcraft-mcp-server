@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.5] - 2026-12-04
+### Fixed
+- `get_media_info` reports the audio again with FilmCraft 0.21, whose probe lists every audio stream
+  (`audio_streams`) instead of one `audio` entry (audio came back as `null`, also for WAV files extracted with
+  `convert_media`). With several streams, `audio.streams` gives their number.
+### Verified
+- FilmCraft 0.21.0 on Windows 11: all end-to-end checks pass.
+
 ## [1.1.4] - 2026-10-13
 ### Added
 - DeepSeek Harness: the plugin folder in the Craft Bridges marketplace is also a Harness bundle (`cordis.patch.yml`

@@ -94,7 +94,7 @@ All downloads: [FilmCraft releases](https://github.com/storytold/filmcraft/relea
 
 ## Requirements
 
-- **FilmCraft** with `filmcraft-cli` (tested with **0.2.1**) — see [Platforms](#platforms)
+- **FilmCraft** with `filmcraft-cli` (tested with **0.21.0**) — see [Platforms](#platforms)
 - Node.js ≥ 20 (bundled with Claude Desktop for `.mcpb` installs)
 
 ## Installation
@@ -170,7 +170,7 @@ npm run pack:codex  # Codex plugin zip
 Linux check in Docker (unpack `filmcraft-<version>-linux-x86_64.tar.gz` first):
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/path/to/filmcraft-0.2.1-linux-x86_64:/opt/filmcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/path/to/filmcraft-0.21.0-linux-x86_64:/opt/filmcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 && node scripts/e2e.mjs"
 ```
 
 ## License

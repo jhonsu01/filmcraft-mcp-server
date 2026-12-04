@@ -94,7 +94,7 @@
 
 ## Требования
 
-- **FilmCraft** с `filmcraft-cli` (проверено на **0.2.1**); см. [Платформы](#платформы)
+- **FilmCraft** с `filmcraft-cli` (проверено на **0.21.0**); см. [Платформы](#платформы)
 - Node.js ≥ 20 (входит в Claude Desktop при установке `.mcpb`)
 
 ## Установка
@@ -170,7 +170,7 @@ npm run pack:codex  # zip-плагин для Codex
 Проверка Linux в Docker (сначала распакуйте `filmcraft-<версия>-linux-x86_64.tar.gz`):
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/путь/к/filmcraft-0.2.1-linux-x86_64:/opt/filmcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/путь/к/filmcraft-0.21.0-linux-x86_64:/opt/filmcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 && node scripts/e2e.mjs"
 ```
 
 ## Лицензия

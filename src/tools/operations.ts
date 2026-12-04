@@ -41,14 +41,16 @@ export interface MediaInfo {
   duration_seconds: number;
   file_size: number;
   video: null | { codec: string; width: number; height: number; fps: number; pixel_format?: string; has_alpha?: boolean; bitrate?: number };
-  audio: null | { codec: string; channels: number; sample_rate: number; bits_per_sample: number | null };
+  audio: null | { codec: string; channels: number; sample_rate: number; bits_per_sample: number | null; streams?: number };
   raw: Record<string, unknown>;
 }
 
 export async function probeMedia(input: string): Promise<MediaInfo> {
   const raw = JSON.parse(await runCli(['probe', input, '--compact'])) as Record<string, any>;
   const v = raw['video'];
-  const a = raw['audio'];
+  // FilmCraft 0.21+ lists every audio stream (audio_streams); earlier versions gave the first one as audio
+  const streams = Array.isArray(raw['audio_streams']) ? (raw['audio_streams'] as any[]) : raw['audio'] ? [raw['audio']] : [];
+  const a = streams[0];
   return {
     name: raw['name'],
     kind: raw['kind'],
@@ -66,7 +68,7 @@ export async function probeMedia(input: string): Promise<MediaInfo> {
           bitrate: v.bitrate,
         }
       : null,
-    audio: a ? { codec: a.codec, channels: a.channels, sample_rate: a.sample_rate, bits_per_sample: a.bits_per_sample } : null,
+    audio: a ? { codec: a.codec, channels: a.channels, sample_rate: a.sample_rate, bits_per_sample: a.bits_per_sample, ...(streams.length > 1 ? { streams: streams.length } : {}) } : null,
     raw,
   };
 }
