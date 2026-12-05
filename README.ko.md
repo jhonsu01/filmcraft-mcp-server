@@ -28,7 +28,7 @@
 
 | 운영체제 | 설치할 FilmCraft 패키지 | 서버가 자동으로 찾는 위치(설정 불필요) | 상태 |
 | --- | --- | --- | --- |
-| **Windows** 10/11 (x64, x86) | MSI 또는 포터블 zip | `C:\Program Files\FilmCraft`, `%LOCALAPPDATA%\Programs\FilmCraft`, `PATH` | ✅ 검증됨 (Windows 11) |
+| **Windows** 10/11 (x64, x86) | MSI 또는 포터블 zip | `C:\Program Files\FilmCraft`, `C:\Program Files\ArtCraft\FilmCraft`, `%LOCALAPPDATA%\Programs\FilmCraft`, `PATH` | ✅ 검증됨 (Windows 11) |
 | **Linux** (x86_64, aarch64, glibc ≥ 2.35) | `.deb`, `.rpm` 또는 `.tar.gz` | `/usr/bin`, `/usr/local/bin`, `/opt/filmcraft/bin`, `~/.local/bin`, `PATH` | ✅ 검증됨 (Debian 12, 화면 없음, e2e 21/21) |
 | **macOS** 11 이상 (Apple 실리콘, Intel) | `.dmg`(앱) **그리고** `filmcraft-cli-<버전>-macos-universal.zip` | `/Applications/FilmCraft.app`, `/usr/local/bin`, `/opt/homebrew/bin`, `~/.local/bin`, `~/bin`, `PATH` | 🟡 지원됨, Mac 실기기에서는 아직 미검증 |
 

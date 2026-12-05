@@ -28,7 +28,7 @@
 
 | Система | Какой пакет FilmCraft установить | Где сервер его находит (без настройки) | Статус |
 | --- | --- | --- | --- |
-| **Windows** 10/11 (x64, x86) | MSI или портативный zip | `C:\Program Files\FilmCraft`, `%LOCALAPPDATA%\Programs\FilmCraft`, `PATH` | ✅ Проверено (Windows 11) |
+| **Windows** 10/11 (x64, x86) | MSI или портативный zip | `C:\Program Files\FilmCraft`, `C:\Program Files\ArtCraft\FilmCraft`, `%LOCALAPPDATA%\Programs\FilmCraft`, `PATH` | ✅ Проверено (Windows 11) |
 | **Linux** (x86_64, aarch64, glibc ≥ 2.35) | `.deb`, `.rpm` или `.tar.gz` | `/usr/bin`, `/usr/local/bin`, `/opt/filmcraft/bin`, `~/.local/bin`, `PATH` | ✅ Проверено (Debian 12, без графики, 21/21 e2e) |
 | **macOS** 11+ (Apple silicon и Intel) | `.dmg` (приложение) **и** `filmcraft-cli-<версия>-macos-universal.zip` | `/Applications/FilmCraft.app`, `/usr/local/bin`, `/opt/homebrew/bin`, `~/.local/bin`, `~/bin`, `PATH` | 🟡 Поддерживается, на Mac ещё не проверено |
 

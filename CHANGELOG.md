@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.1.6] - 2026-12-05
+### Fixed
+- `FILMCRAFT_DIR` naming a folder called like the app (e.g. `D:\Tools\FilmCraft`) was taken for the macOS executable and
+  the folder above it was searched, so `filmcraft-cli` was not found. Now that only happens when the folder does not
+  hold the CLI.
+### Added
+- FilmCraft is also found in `C:\Program Files\ArtCraft\FilmCraft`, where the ArtCraft Launcher installs the Craft apps.
+### Verified
+- Windows 11: unit tests (new install-detection tests fail on 1.1.5) and every end-to-end check pass.
+
 ## [1.1.5] - 2026-12-04
 ### Fixed
 - `get_media_info` reports the audio again with FilmCraft 0.21, whose probe lists every audio stream

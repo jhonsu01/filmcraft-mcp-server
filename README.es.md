@@ -28,7 +28,7 @@ Inspirado en [audacity-mcp-server](https://github.com/jhonsu01/audacity-mcp-serv
 
 | Sistema | Paquete de FilmCraft a instalar | Dónde lo encuentra el servidor (sin configurar) | Estado |
 | --- | --- | --- | --- |
-| **Windows** 10/11 (x64, x86) | MSI o zip portable | `C:\Program Files\FilmCraft`, `%LOCALAPPDATA%\Programs\FilmCraft`, `PATH` | ✅ Verificado (Windows 11) |
+| **Windows** 10/11 (x64, x86) | MSI o zip portable | `C:\Program Files\FilmCraft`, `C:\Program Files\ArtCraft\FilmCraft`, `%LOCALAPPDATA%\Programs\FilmCraft`, `PATH` | ✅ Verificado (Windows 11) |
 | **Linux** (x86_64, aarch64, glibc ≥ 2.35) | `.deb`, `.rpm` o `.tar.gz` | `/usr/bin`, `/usr/local/bin`, `/opt/filmcraft/bin`, `~/.local/bin`, `PATH` | ✅ Verificado (Debian 12, sin interfaz, 21/21 e2e) |
 | **macOS** 11+ (Apple silicon e Intel) | `.dmg` (la app) **más** `filmcraft-cli-<versión>-macos-universal.zip` | `/Applications/FilmCraft.app`, `/usr/local/bin`, `/opt/homebrew/bin`, `~/.local/bin`, `~/bin`, `PATH` | 🟡 Soportado, aún sin probar en un Mac |
 
